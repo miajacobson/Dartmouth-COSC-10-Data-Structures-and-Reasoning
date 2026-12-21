@@ -3,3 +3,7 @@ Motivated by problems that arise in a variety of disciplines, this course examin
 
 ### Instructor
 Timothy Pierson
+
+####
+SA = short assignment
+PS = problem set
